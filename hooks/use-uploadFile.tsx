@@ -5,7 +5,7 @@ import { toast } from "sonner";
 import axios from "axios";
 import { useUser } from "@clerk/clerk-react";
 
-const genAI = new GoogleGenerativeAI("AIzaSyCV9KXm0D9WROWVUSlFfMx6p9l4axfLfec");
+const genAI = new GoogleGenerativeAI(process.env.NEXT_PUBLIC_GEMINI_API_KEY!);
 
 interface SearchResult {
   text: string;
@@ -102,12 +102,12 @@ export const useUploadFile = () => {
 
         // send the key shit
         const sendKey = async (id: string, date: string, status?: string) => {
-          console.log( {
+          console.log({
             id: id,
             userid: user?.id,
             expirationDate: date,
             status: status, // draft sent signed expired
-          })
+          });
           const response = await axios.post(
             `https://contract-management.onrender.com/contract/agreements`,
             {
@@ -126,8 +126,8 @@ export const useUploadFile = () => {
             async (documentId) => {
               await Promise.all([
                 update({ id: documentId, content: res }),
-                sendKey(documentId, keys?.expirationDate, keys?.status), // send to mongo 
-                sendToAPI(documentId, res)                           // send to embedding
+                sendKey(documentId, keys?.expirationDate, keys?.status), // send to mongo
+                sendToAPI(documentId, res), // send to embedding
               ]);
             }
           );
