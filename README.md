@@ -9,18 +9,20 @@
 
 Contract and document workspace with a Notion-style block editor, renewal tracking, file uploads, and Gemini AI assist. Live at [docin.vercel.app](https://docin.vercel.app).
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="public/documents-dark.png">
-    <img src="public/documents.png" alt="Docin documents illustration" width="320">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/docin-editor-publish.png">
+  <img src="docs/images/docin-editor-publish-light.png" alt="Docin BlockNote editor with Publish popover">
+</picture>
 
 ## What it does
 
 - **Nested documents & block editor:** Real-time hierarchical pages powered by Convex and BlockNote, with cover images, emoji icons, soft-delete trash/restore, and public shareable links.
 - **Contract renewals & uploads:** Dedicated `/renewal` and `/upload` workflows alongside Edge Store file storage.
 - **AI & admin:** Gemini-powered document assistance (`@google/generative-ai`), Clerk authentication, dark/light mode, and an `/admin` view.
+
+## Document uploads
+
+![Docin document upload dropzone](docs/images/docin-upload.png)
 
 ## Quick start
 
