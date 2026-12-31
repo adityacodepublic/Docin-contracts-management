@@ -29,7 +29,7 @@ Contract and document workspace combining a real-time block editor with AI PDF-t
 
 <p align="center">
   <img src="docs/images/docin-upload.png" alt="Docin document upload dropzone" width="100%">
-  <sub>Upload view (`/upload`) feeding the PDF-to-Markdown conversion and metadata extraction pipeline.</sub>
+  <sub>Upload view (<code>/upload</code>) feeding the PDF-to-Markdown conversion and metadata extraction pipeline.</sub>
 </p>
 
 ```text
